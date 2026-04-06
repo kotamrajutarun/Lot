@@ -1,0 +1,6 @@
+@echo off
+echo Starting Canada Lotto Analyzer development server...
+echo.
+echo Opening browser and starting Next.js dev server...
+start msedge http://localhost:3000
+npm run dev
